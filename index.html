@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050507">
+<title>Ruthvik Reddy — Software Developer & AI Engineer</title>
+<meta name="description" content="Portfolio of Polu Ruthvik Reddy — software developer building AI-powered applications, retrieval systems and useful digital experiences.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050507;--panel:#111116;--line:rgba(235,235,245,.13);--white:#ededf1;--muted:#92929e;--lav:#b9abff;--green:#36d67e}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 10%,rgba(74,68,105,.13),transparent 48%),#050507}
+a{color:inherit}.wrap{width:min(1180px,89%);margin:auto}.topbar{height:78px;position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;background:linear-gradient(180deg,rgba(5,5,7,.92),rgba(5,5,7,.45));backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.055)}
+.nav{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:650;letter-spacing:-.05em}.brandmark{width:19px;height:19px;border:1px solid #c7c5d4;transform:rotate(45deg);position:relative}.brandmark:after{content:"";position:absolute;inset:4px;background:#c7c5d4}.navlinks{display:flex;gap:clamp(16px,2.5vw,36px)}.navlinks a{text-decoration:none;color:#92929c;font-size:12px;transition:.2s}.navlinks a:hover{color:white}.navright{display:flex;align-items:center;gap:16px}.availability{font-size:11px;color:#a5a5ad;display:flex;align-items:center;gap:8px}.dot{width:6px;height:6px;background:var(--green);border-radius:50%;box-shadow:0 0 12px #36d67e}
+.menu{display:none;background:none;border:0;color:white;font-size:22px}
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:112px 0 76px;isolation:isolate;overflow:hidden}
+#hero-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 49% 48%,transparent 10%,rgba(5,5,7,.2) 58%,#050507 100%);pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:920px;margin:auto;text-align:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#a3a1ad}.kicker:before,.kicker:after{content:"";width:23px;height:1px;background:rgba(210,207,228,.36)}
+.hero h1{font-size:clamp(54px,9.4vw,132px);line-height:.91;letter-spacing:-.075em;font-weight:500;margin:30px 0 24px;background:linear-gradient(180deg,#f0f0f3 8%,#a8a8b2 100%);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero h1 em{font-style:normal;color:#c4baff;background:linear-gradient(120deg,#ded9ff,#9388c7 65%,#d2d0e2);background-clip:text;-webkit-background-clip:text}
+.hero-desc{max-width:570px;margin:0 auto;color:#a1a1ab;font-size:clamp(13px,1.3vw,16px);line-height:1.8;letter-spacing:-.015em}
+.hero-actions{display:flex;justify-content:center;align-items:center;gap:13px;margin-top:34px;flex-wrap:wrap}
+.btn{height:46px;padding:0 21px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;font-size:12px;font-weight:600;transition:transform .2s,background .2s,border .2s}
+.btn:hover{transform:translateY(-2px)}.btn-primary{background:#e8e8ec;color:#111116}.btn-primary:hover{background:var(--green)}.btn-ghost{border:1px solid rgba(230,230,240,.23);background:rgba(20,20,27,.4);color:#e5e5eb}.btn-ghost:hover{border-color:#aaa1d6;background:rgba(90,80,130,.18)}
+.hero-meta{position:absolute;bottom:30px;left:0;right:0;display:flex;justify-content:space-between;color:#62626d;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-size:9px;color:#777681;letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:9px}.scroll-cue:after{content:"";height:27px;width:1px;background:linear-gradient(#888,#222);position:absolute;top:20px;left:50%}
+.section{padding:118px 0;position:relative}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#9b94bc;margin-bottom:15px}.section h2{font-size:clamp(34px,5vw,62px);line-height:1;letter-spacing:-.065em;font-weight:500;margin:0}.section-intro{max-width:380px;color:#92929c;font-size:13px;line-height:1.8;margin:0}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}.about-copy{font-size:clamp(17px,2vw,23px);line-height:1.65;letter-spacing:-.035em;color:#b6b6c0;margin:0}.about-copy strong{color:#f0eff4;font-weight:500}.about-aside{border-left:1px solid var(--line);padding-left:27px;color:#8f8f9b;font-size:13px;line-height:1.9}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:26px}.fact{padding:17px;border:1px solid var(--line);background:linear-gradient(140deg,rgba(255,255,255,.045),rgba(255,255,255,.012));border-radius:8px}.fact b{display:block;font-size:21px;font-weight:500;letter-spacing:-.05em;color:#eee}.fact span{display:block;font-size:10px;color:#858591;margin-top:5px}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.project{display:flex;flex-direction:column;min-height:330px;position:relative;overflow:hidden;padding:28px;border:1px solid rgba(230,230,245,.14);border-radius:10px;background:linear-gradient(145deg,rgba(43,43,54,.66),rgba(13,13,17,.82));box-shadow:inset 0 1px rgba(255,255,255,.08),0 20px 60px rgba(0,0,0,.18);transition:transform .3s,border-color .3s}
+.project:before{content:"";position:absolute;width:260px;height:220px;right:-100px;top:-110px;background:radial-gradient(circle,rgba(170,157,226,.17),transparent 70%);pointer-events:none}.project:hover{transform:translateY(-5px);border-color:rgba(192,181,255,.38)}
+.project-top{display:flex;justify-content:space-between;align-items:center;color:#8f8f9a;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.project-icon{width:37px;height:37px;border:1px solid rgba(230,230,245,.2);border-radius:9px;display:grid;place-items:center;color:#d2caff;font-size:17px}
+.project h3{font-size:clamp(22px,2.6vw,30px);font-weight:500;letter-spacing:-.05em;margin:42px 0 12px}.project p{color:#9999a4;font-size:12px;line-height:1.8;max-width:490px;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:23px}.tag{font-size:9px;color:#b4b1c1;border:1px solid rgba(215,210,235,.16);padding:6px 9px;border-radius:4px;background:rgba(255,255,255,.025)}
+.project-foot{position:static;margin-top:auto;padding-top:22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:#777783;font-size:10px}.project-foot a{text-decoration:none;color:#d2caff}.project-foot a:hover{color:white}
+.skills-shell{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:linear-gradient(135deg,rgba(33,33,41,.52),rgba(11,11,15,.55))}
+.skill-row{display:grid;grid-template-columns:220px 1fr;gap:35px;padding:25px 28px;border-bottom:1px solid var(--line)}.skill-row:last-child{border:0}.skill-label{font-size:11px;color:#c6c1d9;padding-top:7px}.skill-list{display:flex;flex-wrap:wrap;gap:8px}.skill{padding:9px 12px;border-radius:5px;border:1px solid rgba(235,235,245,.12);background:rgba(255,255,255,.035);font-size:11px;color:#b7b7c1}
+.timeline{border-top:1px solid var(--line)}.timeline-item{display:grid;grid-template-columns:220px 1fr;gap:35px;padding:28px 0;border-bottom:1px solid var(--line)}.timeline-date{font-size:11px;color:#888894}.timeline h3{margin:0 0 7px;font-size:17px;font-weight:500;letter-spacing:-.03em}.timeline p{margin:0;color:#8f8f9b;font-size:12px;line-height:1.8}
+.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.cert{padding:18px 20px;border:1px solid var(--line);border-radius:7px;background:rgba(255,255,255,.025);display:flex;justify-content:space-between;align-items:center;gap:15px;font-size:12px;color:#c5c5ce}.cert small{color:#82828e;font-size:10px}
+.contact{padding:95px 0 70px;border-top:1px solid var(--line);text-align:center;background:radial-gradient(ellipse at 50% 100%,rgba(100,86,150,.13),transparent 60%)}
+.contact h2{font-size:clamp(42px,7vw,88px);font-weight:500;letter-spacing:-.075em;line-height:.95;margin:0 auto 20px;max-width:850px}.contact p{color:#92929d;font-size:13px;line-height:1.8;margin:0 auto 28px}
+.contact-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.contact-links a{font-size:11px;color:#c8c5d6;text-decoration:none;border:1px solid var(--line);border-radius:5px;padding:11px 14px}.contact-links a:hover{border-color:#b9abff;color:white}
+footer{padding:23px 0;border-top:1px solid rgba(255,255,255,.07);color:#666671;font-size:10px}.footer-inner{display:flex;justify-content:space-between;gap:20px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+#paper-view{position:fixed;inset:0;z-index:50;background:#050507;display:none;align-items:center;justify-content:center;padding:30px;opacity:0;transition:opacity .3s}#paper-view.open{display:flex}#paper-view.visible{opacity:1}.paper-card{width:min(620px,90vw);border:1px solid rgba(255,255,255,.14);padding:36px;background:linear-gradient(145deg,#1d1c25,#09090c);border-radius:8px;box-shadow:0 30px 100px #000}.paper-card h2{font-weight:500;letter-spacing:-.05em;font-size:34px;margin:0 0 22px}.paper-card p{font-size:13px;line-height:1.8;color:#a2a1ad}.paper-close{margin-top:15px;background:none;border:1px solid var(--line);color:#e7e7ec;padding:10px 14px;border-radius:4px;cursor:pointer}
+@media(max-width:760px){.topbar{height:65px}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 5.5%;background:rgba(8,8,11,.97);border-bottom:1px solid var(--line);flex-direction:column;gap:20px}.navlinks.open{display:flex}.menu{display:block}.availability{display:none}.hero{min-height:92svh;padding-top:100px}.hero h1{font-size:clamp(56px,14vw,92px)}.hero-meta{bottom:20px;font-size:8px}.scroll-cue{display:none}.section{padding:82px 0}.section-head{display:block;margin-bottom:30px}.section-intro{margin-top:18px}.about-grid{grid-template-columns:1fr;gap:25px}.about-aside{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}.project-grid{grid-template-columns:1fr}.project{min-height:310px}.skill-row,.timeline-item{grid-template-columns:1fr;gap:14px;padding:21px}.cert-grid{grid-template-columns:1fr}.footer-inner{flex-direction:column}.contact{padding:75px 0 55px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+ <a class="brand" href="#home"><span class="brandmark"></span><span>Ruthvik<span style="color:#aaa5c1">.</span></span></a>
+ <nav class="navlinks" id="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+ <div class="navright"><span class="availability"><i class="dot"></i> Open to opportunities</span><button class="menu" id="menu" aria-label="Toggle menu">☰</button></div>
+</div></header>
+<main>
+<section class="hero" id="home">
+ <canvas id="hero-canvas" aria-hidden="true"></canvas>
+ <div class="wrap hero-content">
+  <div class="kicker">Software developer&nbsp; · &nbsp;AI enthusiast</div>
+  <h1>Building ideas<br>into <em>intelligent</em><br>experiences.</h1>
+  <p class="hero-desc">I'm <strong style="color:#eee;font-weight:500">Polu Ruthvik Reddy</strong>, a Computer Science undergraduate at VIT-AP. I build practical software and AI-powered applications — from adaptive retrieval systems to interactive tools.</p>
+  <div class="hero-actions"><a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a><a class="btn btn-ghost" href="#contact">Let's connect <span>↗</span></a></div>
+ </div>
+ <div class="wrap hero-meta"><span>Based in Andhra Pradesh, India</span><span>Scroll to explore ↓</span></div>
+</section>
+
+<section class="section" id="about"><div class="wrap">
+ <div class="section-head reveal"><div><div class="eyebrow">01 / About</div><h2>Curious by nature.<br>Builder by choice.</h2></div><p class="section-intro">I enjoy understanding how systems work, connecting ideas across disciplines, and turning what I learn into useful applications.</p></div>
+ <div class="about-grid reveal">
+  <p class="about-copy">I'm a <strong>Computer Science and Engineering student at VIT-AP University</strong> with a focus on software development and applied AI. My work spans backend APIs, document and image processing, retrieval-augmented generation, and machine learning. I care about building things that are not only technically interesting, but also <strong>clear, useful, and reliable.</strong></p>
+  <div class="about-aside">Currently strengthening my foundations in full-stack engineering while exploring how modern AI systems can solve real-world problems.<div class="facts"><div class="fact"><b>10</b><span>Projects & research</span></div><div class="fact"><b>2027</b><span>Expected graduation</span></div><div class="fact"><b>88.73%</b><span>SoundSense test accuracy</span></div><div class="fact"><b>VIT-AP</b><span>University</span></div></div></div>
+ </div>
+</div></section>
+
+<section class="section" id="projects"><div class="wrap">
+ <div class="section-head reveal"><div><div class="eyebrow">02 / Selected work</div><h2>Things I've<br>put into motion.</h2></div><p class="section-intro">From agentic AI and machine learning to voice assistants, research, Java applications, and embedded systems.</p></div>
+ <div class="project-grid">
+  <article class="project reveal"><div class="project-top"><span>01 · AI / Retrieval</span><span class="project-icon">⌘</span></div><h3>Adaptive Multimodal<br>Agentic RAG System</h3><p>An adaptive question-answering workflow that analyzes query complexity, adjusts retrieval depth, reranks context, and supports image-based visual question answering.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LangGraph</span><span class="tag">Gemini API</span><span class="tag">Cross-Encoder</span></div><div class="project-foot"><span>Retrieval · Reranking · Evaluation</span><a href="https://github.com/Ruthvik2910" target="_blank" rel="noreferrer">GitHub ↗</a></div></article>
+  <article class="project reveal"><div class="project-top"><span>02 · AI / Productivity</span><span class="project-icon">▤</span></div><h3>Document Summary<br>Assistant</h3><p>A document-processing web application that extracts content from PDFs, uses OCR when needed, and generates concise natural-language summaries through a generative AI model.</p><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">PyMuPDF</span><span class="tag">Pytesseract</span><span class="tag">Gemini API</span></div><div class="project-foot"><span>PDF extraction · OCR · Summarization</span><a href="https://github.com/Ruthvik2910" target="_blank" rel="noreferrer">GitHub ↗</a></div></article>
+  <article class="project reveal"><div class="project-top"><span>03 · Machine Learning</span><span class="project-icon">♫</span></div><h3>SoundSense — Music<br>Genre Classification</h3><p>An interactive audio classifier that predicts one of ten music genres using Mel-spectrogram representations, CNN-based learning, overlapping segments, and aggregated predictions.</p><div class="tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">Librosa</span><span class="tag">Streamlit</span></div><div class="project-foot"><span>10 genres · 88.73% test accuracy</span><a href="https://github.com/Ruthvik2910" target="_blank" rel="noreferrer">GitHub ↗</a></div></article>
+  <article class="project reveal"><div class="project-top"><span>04 · AI / Voice assistant</span><span class="project-icon">◉</span></div><h3>Jarvis — AI Voice<br>Assistant</h3><p>A desktop voice assistant with wake-word detection, speech input and spoken responses. Connected to an AI model and desktop workflows to help carry out everyday tasks.</p><div class="tags"><span class="tag">Python</span><span class="tag">Gemini API</span><span class="tag">Porcupine</span><span class="tag">Speech / TTS</span><span class="tag">Automation</span></div><div class="project-foot"><span>Voice interaction · Desktop automation</span><a href="https://github.com/Ruthvik2910/Jarvis" target="_blank" rel="noreferrer">GitHub ↗</a></div></article>
+  <article class="project reveal"><div class="project-top"><span>05 · Generative AI</span><span class="project-icon">✚</span></div><h3>Medical AI<br>Chatbot</h3><p>A conversational AI project concept built around answering medical-information questions in natural language, exploring accessible and context-aware responses with IBM watsonx.ai.</p><div class="tags"><span class="tag">Generative AI</span><span class="tag">IBM watsonx.ai</span><span class="tag">Conversational AI</span></div><div class="project-foot"><span>AI chatbot · Information assistance</span><span>Project</span></div></article>
+  <article class="project reveal"><div class="project-top"><span>06 · AI / Personal productivity</span><span class="project-icon">₹</span></div><h3>AI Personal<br>Finance Advisor</h3><p>An AI-powered personal finance project concept focused on helping users understand spending and make more informed financial decisions through conversational guidance.</p><div class="tags"><span class="tag">AI</span><span class="tag">Personal finance</span><span class="tag">Conversational interface</span></div><div class="project-foot"><span>Financial insights · AI assistance</span><span>Project</span></div></article>
+  <article class="project reveal"><div class="project-top"><span>08 · Research / Computer vision</span><span class="project-icon">◈</span></div><h3>Underwater Image<br>Enhancement</h3><p>Research work on underwater image enhancement through fusion of frequency-domain and spatial-domain information, aimed at improving visual quality in challenging underwater scenes.</p><div class="tags"><span class="tag">Image processing</span><span class="tag">Computer vision</span><span class="tag">Frequency domain</span><span class="tag">Spatial domain</span></div><div class="project-foot"><span>Research project</span><span>Project</span></div></article>
+  <article class="project reveal"><div class="project-top"><span>09 · Embedded systems</span><span class="project-icon">⌁</span></div><h3>Fault Detection in<br>Transmission Lines</h3><p>An Arduino Uno-based system designed to detect faults in electrical transmission lines. You led the project and worked on the programming and fault-detection implementation.</p><div class="tags"><span class="tag">Arduino Uno</span><span class="tag">Embedded systems</span><span class="tag">Sensors</span></div><div class="project-foot"><span>Project lead · Academic project</span><span>Hardware</span></div></article>
+  <article class="project reveal"><div class="project-top"><span>10 · Embedded systems / IoT</span><span class="project-icon">♻</span></div><h3>Smart Garbage<br>Collector</h3><p>An automated waste-segregation system that identifies wet, dry and metal waste and uses sensor-driven, servo-controlled sorting to reduce manual separation.</p><div class="tags"><span class="tag">Microcontrollers</span><span class="tag">Sensors</span><span class="tag">Servo control</span><span class="tag">Embedded systems</span></div><div class="project-foot"><span>Project lead · Academic project</span><span>Hardware</span></div></article>
+  <article class="project reveal"><div class="project-top"><span>11 · Java / Application</span><span class="project-icon">▣</span></div><h3>ATM Machine<br>Simulation</h3><p>A menu-driven Java application featuring PIN authentication, balance enquiry, deposits, withdrawals and mini-statements, with input validation and transaction handling.</p><div class="tags"><span class="tag">Java</span><span class="tag">OOP</span><span class="tag">Validation</span><span class="tag">VS Code</span></div><div class="project-foot"><span>Academic project</span><span>Java application</span></div></article>
+ </div>
+</div></section>
+
+<section class="section" id="skills"><div class="wrap">
+ <div class="section-head reveal"><div><div class="eyebrow">03 / Toolkit</div><h2>Tools of the trade.</h2></div><p class="section-intro">Technologies and concepts I've used across coursework and hands-on projects.</p></div>
+ <div class="skills-shell reveal">
+  <div class="skill-row"><div class="skill-label">Programming languages</div><div class="skill-list"><span class="skill">Python</span><span class="skill">Java</span><span class="skill">C</span><span class="skill">C++</span><span class="skill">JavaScript</span><span class="skill">SQL</span></div></div>
+  <div class="skill-row"><div class="skill-label">Frontend</div><div class="skill-list"><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span></div></div>
+  <div class="skill-row"><div class="skill-label">Backend & APIs</div><div class="skill-list"><span class="skill">FastAPI</span><span class="skill">REST APIs</span><span class="skill">Streamlit</span></div></div>
+  <div class="skill-row"><div class="skill-label">AI / ML & processing</div><div class="skill-list"><span class="skill">LangGraph</span><span class="skill">RAG</span><span class="skill">Semantic search</span><span class="skill">Retrieval & reranking</span><span class="skill">TensorFlow</span><span class="skill">Keras</span><span class="skill">Librosa</span><span class="skill">OCR</span></div></div>
+  <div class="skill-row"><div class="skill-label">Tools & foundations</div><div class="skill-list"><span class="skill">Git</span><span class="skill">GitHub</span><span class="skill">VS Code</span><span class="skill">OOP</span><span class="skill">DSA</span><span class="skill">Model evaluation</span><span class="skill">API integration</span></div></div>
+ </div>
+</div></section>
+
+<section class="section" id="education"><div class="wrap">
+ <div class="section-head reveal"><div><div class="eyebrow">04 / Background</div><h2>Learning with intent.</h2></div><p class="section-intro">My academic foundation and certifications that support my work in software and AI.</p></div>
+ <div class="timeline reveal">
+  <div class="timeline-item"><div class="timeline-date">Expected 2027</div><div><h3>VIT-AP University · Amaravati, Andhra Pradesh</h3><p>B.Tech — Computer Science and Engineering (Core)<br>CGPA: 7.96 / 10</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">2021</div><div><h3>Sri Shirdi Sai Vidya Nikethan · Rajahmundry</h3><p>Class X · 96.83%</p></div></div>
+ </div>
+ <div style="margin-top:44px" class="reveal"><div class="eyebrow">Certifications</div><div class="cert-grid"><div class="cert"><span>Generative AI Using IBM watsonx.ai</span><small>IBM SkillsBuild</small></div><div class="cert"><span>AWS Academy Cloud Architecting</span><small>AWS Academy</small></div></div></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap reveal">
+ <div class="eyebrow">05 / Contact</div><h2>Have an idea?<br>Let's build it.</h2><p>I'm open to opportunities, collaborations, and conversations about software and AI.</p>
+ <div class="contact-links"><a href="mailto:ruthvik2910@gmail.com">ruthvik2910@gmail.com ↗</a><a href="tel:+919014113807">+91 90141 13807</a><a href="https://github.com/Ruthvik2910" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2026 Polu Ruthvik Reddy</span><span>Designed with a little bit of glass.</span><a href="#home" style="text-decoration:none;color:#aaa">Back to top ↑</a></div></footer>
+
+<div id="paper-view" role="dialog" aria-modal="true" aria-label="About this portfolio"><div class="paper-card"><div class="eyebrow">A note from Ruthvik</div><h2>Built with curiosity.</h2><p>This portfolio is a snapshot of what I'm learning and building. I enjoy working across software engineering and AI — understanding a problem, designing a system, and bringing it to life through code.</p><p>Want to talk about a project, opportunity, or idea? I'd be happy to connect.</p><button class="paper-close" id="paper-close">Close ↗</button></div></div>
+
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const canvas=document.querySelector('#hero-canvas');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer,scene,camera,root,meshes=[],pointer=new THREE.Vector2(3,3),hover=null;
+try{
+ renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'});
+ renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.setSize(innerWidth,innerHeight);
+ renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;renderer.outputColorSpace=THREE.SRGBColorSpace;
+ scene=new THREE.Scene();camera=new THREE.PerspectiveCamera(32,innerWidth/innerHeight,.1,4000);camera.position.z=innerHeight*1.72;
+ const pmrem=new THREE.PMREMGenerator(renderer);scene.environment=pmrem.fromScene(new RoomEnvironment(),.04).texture;scene.environmentIntensity=.5;
+ scene.add(new THREE.HemisphereLight(0xcbd4ff,0x15131b,.7));
+ const key=new THREE.DirectionalLight(0xe8edff,2.4);key.position.set(-innerWidth*.4,innerHeight*.55,innerHeight);scene.add(key);
+ const fill=new THREE.DirectionalLight(0x9589c5,.7);fill.position.set(innerWidth*.55,-innerHeight*.4,innerHeight*.6);scene.add(fill);
+ root=new THREE.Group();scene.add(root);
+ const mat=new THREE.MeshPhysicalMaterial({color:0x19191f,metalness:.06,roughness:.29,clearcoat:.9,clearcoatRoughness:.1,iridescence:.65,iridescenceIOR:1.3,iridescenceThicknessRange:[250,650],envMapIntensity:1.25,transparent:true,opacity:.93});
+ // Five polygonal extrusions form a loose fractured glass plane behind the headline.
+ const w=Math.min(innerWidth*.78,1080),h=Math.min(innerHeight*.62,590),x=w/2,y=h/2;
+ const pts={
+  tl:[-x,-y],t1:[-x*.34,-y],t2:[x*.28,-y],tr:[x,-y],
+  r1:[x,y*.05],br:[x,y],b2:[x*.24,y],b1:[-x*.32,y],bl:[-x,y],
+  j0:[-x*.18,y*.43],j1:[x*.02,y*.19],j2:[x*.39,-y*.02]
+ };
+ const cells=[['tl','t1','j0','b1','bl'],['t1','t2','j1','j0'],['t2','tr','r1','j2','j1'],['j0','j1','j2','b2','b1'],['j2','r1','br','b2']];
+ const shapes=cells.map((keys,i)=>{
+  const s=new THREE.Shape();keys.forEach((k,j)=>{const [px,py]=pts[k];if(j===0)s.moveTo(px,py);else s.lineTo(px,py)});s.closePath();
+  const g=new THREE.ExtrudeGeometry(s,{depth:16,bevelEnabled:true,bevelSegments:3,bevelSize:3,bevelThickness:3,curveSegments:5});
+  const m=new THREE.Mesh(g,mat.clone());m.position.z=-i*2; m.userData.home=m.position.clone();m.userData.phase=i*1.4;root.add(m);meshes.push(m);return m;
+ });
+ root.rotation.z=-.035;
+ const ray=new THREE.Raycaster();
+ function onMove(e){pointer.x=e.clientX/innerWidth*2-1;pointer.y=-(e.clientY/innerHeight)*2+1;}
+ addEventListener('pointermove',onMove);
+ addEventListener('pointerleave',()=>pointer.set(3,3));
+ function resize(){camera.aspect=innerWidth/innerHeight;camera.position.z=innerHeight*1.72;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));}
+ addEventListener('resize',resize);
+ const clock=new THREE.Clock();
+ function tick(){
+  if(reduced)return;
+  requestAnimationFrame(tick);const t=clock.getElapsedTime();
+  const tx=pointer.x<2?pointer.y*.075:0,ty=pointer.x<2?pointer.x*.09:0;
+  root.rotation.x+=(tx-root.rotation.x)*.035;root.rotation.y+=(ty-root.rotation.y)*.035;
+  ray.setFromCamera(pointer,camera);const hits=ray.intersectObjects(meshes,false);hover=hits.length?hits[0].object:null;
+  meshes.forEach((m,i)=>{const hot=m===hover;m.position.z+=(m.userData.home.z+(hot?48:0)+Math.sin(t*.5+m.userData.phase)*3-m.position.z)*.09;m.rotation.x+=(hot?-.12:Math.sin(t*.35+m.userData.phase)*.012-m.rotation.x)*.08;m.rotation.y+=(hot?.14*Math.sign(pointer.x||1):Math.sin(t*.4+m.userData.phase)*.015-m.rotation.y)*.08;m.material.iridescence+=(hot?1:.65-m.material.iridescence)*.08;m.material.envMapIntensity+=(hot?1.9:1.25-m.material.envMapIntensity)*.08;});
+  renderer.render(scene,camera);
+ }
+ if(!reduced)tick();else renderer.render(scene,camera);
+}catch(err){canvas.style.display='none';console.warn('WebGL unavailable; showing the CSS portfolio background.',err);}
+</script>
+<script>
+const menu=document.querySelector('#menu'),nav=document.querySelector('#navlinks');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const target=document.querySelector(a.getAttribute('href'));if(target){e.preventDefault();target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}}));
+</script>
+</body></html>
